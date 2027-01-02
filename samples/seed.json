@@ -1,0 +1,22 @@
+{
+  "students": [
+    {"id": "S001", "name": "Rahul", "groups": ["G01", "G02"]},
+    {"id": "S002", "name": "Sneha", "groups": ["G02", "G03"]},
+    {"id": "S003", "name": "Class C representative", "groups": ["G03"]},
+    {"id": "S004", "name": "Amit", "groups": ["G01", "G04"]},
+    {"id": "S005", "name": "Priya", "groups": ["G02", "G05"]}
+  ],
+  "groups": [
+    {"code": "G01", "name": "Class A"},
+    {"code": "G02", "name": "Class B"},
+    {"code": "G03", "name": "Class C"},
+    {"code": "G04", "name": "Hostel"},
+    {"code": "G05", "name": "Friends"}
+  ],
+  "scholarship": {
+    "name": "Scholarship S1",
+    "fee": 500,
+    "deadline": "2027-01-10",
+    "groups": ["G01"]
+  }
+}

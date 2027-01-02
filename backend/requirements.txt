@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pydantic-settings
+python-dotenv
+python-multipart
+PyJWT
+bcrypt
+sse-starlette
+google-adk
+google-genai
+pytest
+httpx

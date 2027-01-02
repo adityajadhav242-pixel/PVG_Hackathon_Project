@@ -1,0 +1,6 @@
+[
+  {"parent": "M5", "target_group": "G03", "sender": "S003", "edits": {}},
+  {"parent": "M3", "target_group": "G05", "sender": "S005", "edits": {"fee": 1000}},
+  {"parent": "M2", "target_group": "G04", "sender": "S004", "edits": {}},
+  {"parent": "M6", "target_group": "G04", "sender": "S004", "edits": {"deadline": "2027-01-20"}}
+]

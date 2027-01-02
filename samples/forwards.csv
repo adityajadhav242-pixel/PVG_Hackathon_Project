@@ -1,0 +1,5 @@
+message_id,parent_id,group_id,student_id,fee,deadline,text
+M9,M5,G03,S003,,,Forwarded scholarship notice
+M10,M3,G05,S005,1000,,Updated fee information
+M11,M2,G04,S004,,2027-01-20,Updated deadline information
+M12,M2,G02,S999,900,,Unknown student example
